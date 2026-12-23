@@ -58,7 +58,9 @@
 
 ## 🚀 Projects
 
-🔹 **AI-Powered Waste Management System**  
+🔹 **WasteX: Cross-Dataset Generalization and Confidence Calibration of MobileNetV2 for Waste Classification** 
+🔹 **RetinaSure: An Explainable and Uncertainty-Aware Deep Learning Framework for Reliable Diabetic Retinopathy Detection and Severity Grading** 
+🔹 **Evidence Retrieval and Construction for Fact-Verification to Mitigate Misinformation in Hindi Language Context (HindiFact AI)**
 🔹 **Demand Forecasting System**
 
 ---
